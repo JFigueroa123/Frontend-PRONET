@@ -50,7 +50,15 @@ export class PagosComponent {
       Swal.fire({
         title: "Pago Realizado Correctamente",
         icon: "success",
-        draggable: true
+        draggable: true,
+        html: `
+          <div>
+            <b>Número de transacción: </b> <span style="color: green;">${res.strAutorizationCode}</span><br/>
+            <b>Monto Retirado: </b> <span style="color: green;">${res.dblCashAmount}</span><br/>
+            <b>Comisión por retiro: </b> <span style="color: green;">${res.dblCommissionFee}</span><br/>
+            <b>Nombre: </b> <span style="color: green;">${res.strName}</span><br/>
+          </div>
+        `
       });
     }, err => {
         Swal.fire({

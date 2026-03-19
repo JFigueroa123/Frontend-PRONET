@@ -2,7 +2,7 @@ export interface ConsutaRequestI {
   strIdentificador01: string
   strIdentificador02: string
   strIdentificador03: string
-  double_dblCashAmount: number
+  dblCashAmount: number
   strCurrency: string
 }
 

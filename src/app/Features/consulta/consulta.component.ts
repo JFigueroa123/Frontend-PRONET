@@ -46,7 +46,7 @@ export class ConsultaComponent implements OnInit{
         strIdentificador01:   [null, Validators.required],
         strIdentificador02:   [null, Validators.required],
         strIdentificador03:   [null, Validators.required],
-        double_dblCashAmount: [null, Validators.required],
+        dblCashAmount:        [null, Validators.required],
         strCurrency:          [null, Validators.required]
     });
   }
