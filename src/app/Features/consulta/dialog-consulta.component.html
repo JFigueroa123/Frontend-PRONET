@@ -1,0 +1,20 @@
+<h2 mat-dialog-title class="text-center">Consultar</h2>
+<mat-dialog-content class="mat-typography">
+  <h6>Monto Efectivo</h6>
+  <p>{{data.dblCashAmount}}</p>
+
+  <h6>Comisión</h6>
+  <p>{{data.dblCommissionFee}}</p>
+
+  <h6>Código autorización</h6>
+  <p>{{data.strAutorizationCode}}</p>
+
+  <h6>Nombre</h6>
+  <p>{{data.strName}}</p>
+
+  <h6>Mensaje</h6>
+  <p>{{data.strResponseMessage}}</p>
+</mat-dialog-content>
+<mat-dialog-actions align="end">
+  <button mat-button mat-dialog-close>Cancel</button>
+</mat-dialog-actions>
